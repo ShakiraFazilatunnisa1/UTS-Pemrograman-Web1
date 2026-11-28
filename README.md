@@ -3,8 +3,6 @@
 
 Repositori ini berisi dua project pengembangan aplikasi Bloomy's Flower Shop, yaitu **Project 1 (Frontend Website)** dan **Project 2 (Backend CRUD API)** yang dikembangkan sebagai satu kesatuan.
 
-## Daftar Project
-
 ### Project 1 — Bloomy's Flower Shop
 
 Aplikasi website toko bunga online yang menyediakan informasi produk, detail koleksi bunga, autentikasi pengguna, dan fitur pemesanan.
@@ -22,12 +20,12 @@ Aplikasi website toko bunga online yang menyediakan informasi produk, detail kol
 - Halaman beranda dan informasi Bloomy's.
 - Menampilkan koleksi produk bunga.
 - Detail produk dan informasi harga.
+- Fitur Tanya Kami melalui WhatsApp.
 - Registrasi dan login pengguna.
 - Fitur lupa password dan reset password.
 - Halaman utama setelah login.
 - Form pemesanan produk.
 - Pengiriman detail pesanan melalui WhatsApp.
-- Fitur Tanya Kami melalui WhatsApp.
 
 ### Project 2 — CRUD API Bloomy's
 
@@ -104,10 +102,12 @@ Bloomys/
 # Dokumentasi Project 1
 ## Bloomy's Flower Shop
 
-### 1. Beranda dan Tampilan Website
+### 1. Tampilan Bloomy's
 
+**Beranda**
 ![Beranda](./Screenshot/Tampilan_web/Beranda.png)
 
+**Tentang Bloomy's**
 ![Tentang Bloomy's](./Screenshot/Tampilan_web/Tentang_bloomys.png)
 
 ### 2. Koleksi dan Detail Produk
