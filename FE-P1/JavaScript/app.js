@@ -336,14 +336,16 @@ function logoutUser() {
 
 
 // MENAMPILKAN DETAIL PRODUK
+
+// MENAMPILKAN DETAIL PRODUK
 const productImage = document.getElementById("productImage");
 
 if (productImage) {
-
     const params = new URLSearchParams(window.location.search);
-    const productId = params.get("id");
+    const productId = params.get("id") || "1";
 
-    const product = products[productId];
+    // Mengambil produk dari data.js
+    const product = daftarProduk[productId];
 
     const productName = document.getElementById("productName");
     const productPrice = document.getElementById("productPrice");
@@ -351,9 +353,9 @@ if (productImage) {
     const orderButton = document.getElementById("orderButton");
 
     if (product) {
-
         productName.textContent = product.name;
-        productPrice.textContent = product.price;
+        productPrice.textContent =
+            "Rp" + product.price.toLocaleString("id-ID");
         productDescription.textContent = product.description;
 
         productImage.src = product.image;
@@ -361,15 +363,14 @@ if (productImage) {
 
         // TANYA KAMI MELALUI WHATSAPP
         if (orderButton) {
-
             const nomorWhatsApp = "6281224103373";
 
-            const pesan = `Halo Bloomy's! 👋
+            const pesan = `Halo Bloomy's!
 
             Saya ingin bertanya mengenai produk:
 
             Nama Produk: ${product.name}
-            Harga: ${product.price}
+            Harga: Rp${product.price.toLocaleString("id-ID")}
 
             Apakah produk ini masih tersedia?
 
@@ -377,24 +378,25 @@ if (productImage) {
 
             Terima kasih!`;
 
-            const linkWhatsApp = "https://wa.me/" + nomorWhatsApp + "?text=" + encodeURIComponent(pesan);
-            orderButton.href = linkWhatsApp;
-        }
+                        const linkWhatsApp =
+                            "https://wa.me/" + nomorWhatsApp +
+                            "?text=" + encodeURIComponent(pesan);
 
-    } else {
+                        orderButton.href = linkWhatsApp;
+                    }
 
-        productName.textContent = "Produk tidak ditemukan";
-        productPrice.textContent = "-";
+                } else {
+                    productName.textContent = "Produk tidak ditemukan";
+                    productPrice.textContent = "-";
+                    productDescription.textContent =
+                        "Maaf, produk yang kamu cari tidak tersedia.";
 
-        productDescription.textContent =
-            "Maaf, produk yang kamu cari tidak tersedia.";
+                    productImage.src = "image/garbera.JPEG";
 
-        productImage.src = "image/garbera.JPEG";
-
-        if (orderButton) {
-            orderButton.style.display = "none";
-        }
-    }
+                    if (orderButton) {
+                        orderButton.style.display = "none";
+                    }
+                }
 }
 
 // NAMA PENGGUNA DI MENU UTAMA

@@ -1,0 +1,25 @@
+info:
+  name: Create Product
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://localhost:3000/api/products
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Tulip Romance",
+        "price": 190000,
+        "image": "image/tulip.JPEG",
+        "description": "Buket bunga tulip yang elegan dan romantis."
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
