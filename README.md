@@ -110,15 +110,18 @@ Bloomys/
 **Tentang Bloomy's**
 ![Tentang Bloomy's](./Screenshot/Tampilan_web/Tentang_bloomys.png)
 
-### 2. Koleksi dan Detail Produk
-
+**Koleksi Produk**
 ![Koleksi Produk](./Screenshot/Tampilan_web/Product_bloomys.png)
 
+**Detail Produk**
 ![Detail Produk](./Screenshot/Tampilan_web/Detail-product.png)
 
+**Fitur Tanya Kami melalui WhatsApp**
+![Template Tanya Kami](./Screenshot/Tampilan_web/Template_tanyakami.png)
+
+**Template Chat Tanya Kami**
 ![Tanya Kami](./Screenshot/Tampilan_web/Tanya_kami.png)
 
-![Template Tanya Kami](./Screenshot/Tampilan_web/Template_tanyakami.png)
 
 ### 3. Autentikasi Pengguna
 
