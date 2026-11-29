@@ -116,6 +116,9 @@ Bloomys/
 **Detail Produk**
 ![Detail Produk](./Screenshot/Tampilan_web/Detail-product.png)
 
+**Footer Web**
+![Footer Bloomy's](./Screenshot/Tampilan_web/Footer_bloomys.png)
+
 **Fitur Tanya Kami melalui WhatsApp**
 ![Template Tanya Kami](./Screenshot/Tampilan_web/Template_tanyakami.png)
 
@@ -123,31 +126,49 @@ Bloomys/
 ![Tanya Kami](./Screenshot/Tampilan_web/Tanya_kami.png)
 
 
-### 3. Autentikasi Pengguna
+### 2. Autentikasi Pengguna
 
+**NavBar**
+![Navbar_login_regist](./Screenshot/Tampilan_web/Navbar_login_regist.png)
+
+**Registrasi Akun**
 ![Registrasi](./Screenshot/Tampilan_web/Registrasi_akun.png)
 
+**Login Akun**
 ![Login](./Screenshot/Tampilan_web/Login_akun.png)
 
+**Reset Password**
 ![Reset Password](./Screenshot/Tampilan_web/Reset_password.png)
 
-![Akun Demo](./Screenshot/Tampilan_web/Akun_demo.png)
+**Footer Web**
+![Footer Bloomy's](./Screenshot/Tampilan_web/Footer_bloomys.png)
 
-### 4. Halaman Utama dan Pemesanan
 
+### 3. Halaman Utama dan Pemesanan
+
+**Beranda Setelah Login**
 ![Beranda Setelah Login](./Screenshot/Tampilan_web/Beranda_login.png)
 
+**Produk Penjualan**
 ![Produk Setelah Login](./Screenshot/Tampilan_web/Product_login.png)
 
+**NavBar Pemesanan**
+![Navbar_login_regist](./Screenshot/Tampilan_web/Navbar_login_regist.png)
+
+**Form Pemesanan**
 ![Form Pemesanan](./Screenshot/Tampilan_web/Form_pemesanan.png)
 
-![Template Pemesanan](./Screenshot/Tampilan_web/Template_pemesanan.png)
+**Footer Web**
+![Footer Bloomy's](./Screenshot/Tampilan_web/Footer_bloomys.png)
 
+**Pemesanan Melalui Whatsapp**
 ![Pemesanan](./Screenshot/Tampilan_web/Pemesanan.png)
 
-### 5. Footer dan Integrasi Media Sosial
+**Template Chat Pemesanan**
+![Template Pemesanan](./Screenshot/Tampilan_web/Template_pemesanan.png)
 
-![Footer Bloomy's](./Screenshot/Tampilan_web/Footer_bloomys.png)
+
+### 5. Integrasi Media Sosial
 
 ![Instagram](./Screenshot/Tampilan_web/Footer_ig.png)
 
