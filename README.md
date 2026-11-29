@@ -179,35 +179,7 @@ Bloomys/
 # Dokumentasi Project 2
 ## CRUD API Bloomy's
 
-### 1. Persiapan dan Menjalankan API
-
-Pastikan Node.js sudah terinstal pada perangkat.
-
-Buka terminal pada folder project, kemudian jalankan perintah berikut:
-
-```bash
-cd BE-P2
-```
-
-Instal seluruh dependencies:
-
-```bash
-npm install
-```
-
-Jalankan server API:
-
-```bash
-npm start
-```
-
-Jika berhasil, terminal akan menampilkan:
-
-```text
-Bloomy's API berjalan di http://localhost:3000
-```
-
-### 2. Endpoint API
+### 1. Endpoint API
 
 Base URL:
 
@@ -223,31 +195,8 @@ http://localhost:3000/api/products
 | PUT | `/api/products/:id` | Memperbarui produk berdasarkan ID |
 | DELETE | `/api/products/:id` | Menghapus produk berdasarkan ID |
 
-### 3. Contoh Request Body
 
-**POST — Tambah Produk**
-
-```json
-{
-  "name": "Tulip Bouquet",
-  "price": 190000,
-  "image": "image/tulip.JPEG",
-  "description": "Buket bunga tulip yang elegan."
-}
-```
-
-**PUT — Update Produk**
-
-```json
-{
-  "name": "Tulip Bouquet Premium",
-  "price": 220000,
-  "image": "image/tulip.JPEG",
-  "description": "Buket bunga tulip premium."
-}
-```
-
-### 4. Hasil Pengujian API Menggunakan Bruno
+### 2. Hasil Pengujian API Menggunakan Bruno
 
 Pengujian dilakukan menggunakan aplikasi Bruno untuk memastikan setiap endpoint CRUD dapat berjalan dengan baik.
 
