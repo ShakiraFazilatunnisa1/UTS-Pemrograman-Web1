@@ -176,8 +176,8 @@ Bloomys/
 
 ---
 
-### Link Website — Bloomy's Flower Shop
-https://flower-bloomlys.netlify.app/
+# Link Website — Bloomy's Flower Shop
+## https://flower-bloomlys.netlify.app/
 
 # Dokumentasi Project 2
 ## CRUD API Bloomy's
